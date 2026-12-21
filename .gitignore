@@ -1,0 +1,10 @@
+﻿work/
+transcript
+vsim.wlf
+*.vcd
+*.wlf
+*.zip
+*.exe
+__pycache__/
+modelsim.ini
+.DS_Store
